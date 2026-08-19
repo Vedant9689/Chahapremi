@@ -1,0 +1,886 @@
+<!DOCTYPE html>
+<html lang="mr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>अस्सल चहाप्रेमी | नगर चे सुप्रसिद्ध - शाखा नं. १८, डी.वाय. पाटील चौक, लोहगाव, पुणे</title>
+  <meta name="description" content="अस्सल चहाप्रेमी (Assal Chahapremi) - नगर चे सुप्रसिद्ध चहा आणि असली मक्खन बन मस्का. शाखा नं. १८, डी.वाय. पाटील चौक, लोहगाव, पुणे. Garma-garam kadak chai, bun maska, cold coffee, and snacks!">
+  
+  <!-- Google Fonts: Rozha One & Tiro Devanagari Marathi & Poppins & Yatra One -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Rozha+One&family=Tiro+Devanagari+Marathi:ital@0;1&family=Yatra+One&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Favicon / Brand icon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container marquee-container">
+      <div class="marquee-content">
+        <span class="badge-pill">🎉 नगर चे सुप्रसिद्ध</span>
+        <span data-i18n="announcement_text">अस्सल चहाप्रेमी शाखा नं. १८ - डी.वाय. पाटील चौक, लोहगाव, पुणे | चहा म्हटलं कि आम्हीच!</span>
+        <span class="dot-sep">•</span>
+        <span data-i18n="announcement_call">फ्रँचायझी चौकशी: <strong>+91 9156 700 803</strong></span>
+        <span class="dot-sep">•</span>
+        <span data-i18n="announcement_timing">वेळ: सकाळी ६:०० ते रात्री ११:३०</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      
+      <!-- Brand Logo & Identity -->
+      <a href="#home" class="brand-logo" aria-label="Assal Chahapremi Home">
+        <div class="logo-symbol">
+          <div class="cup-icon">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="chai-cup-svg">
+              <path d="M14 20H46C46 20 44 48 30 48C16 48 14 20 14 20Z" fill="url(#teaGradient)" stroke="#F59E0B" stroke-width="2.5"/>
+              <path d="M46 25C51 25 54 28 54 33C54 38 50 41 44 41" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+              <path d="M22 14C22 14 24 10 22 7" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" class="steam-1"/>
+              <path d="M30 14C30 14 32 8 30 5" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" class="steam-2"/>
+              <path d="M38 14C38 14 40 10 38 7" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" class="steam-3"/>
+              <path d="M10 52H50" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+              <defs>
+                <linearGradient id="teaGradient" x1="30" y1="20" x2="30" y2="48" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#F59E0B"/>
+                  <stop offset="1" stop-color="#C2410C"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <span class="est-badge">Est. 2018</span>
+        </div>
+        <div class="brand-text-wrap">
+          <div class="brand-sub-tag" data-i18n="nagar_famous">नगर चे सुप्रसिद्ध...</div>
+          <div class="brand-title">अस्सल चहाप्रेमी<span class="tm-mark">TM</span></div>
+          <div class="brand-desc-tag" data-i18n="bun_maska_tag">असली मक्खन बन मस्का...</div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="main-nav" id="mainNav">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active" data-i18n="nav_home">मुखपृष्ठ</a></li>
+          <li><a href="#menu" class="nav-link" data-i18n="nav_menu">मेनू कार्ड 📋</a></li>
+          <li><a href="#specialities" class="nav-link" data-i18n="nav_specialities">खासियती ✨</a></li>
+          <li><a href="#quotes" class="nav-link" data-i18n="nav_vibes">कट्टा & कोट्स ☕</a></li>
+          <li><a href="#franchise" class="nav-link" data-i18n="nav_franchise">फ्रँचायझी 🤝</a></li>
+          <li><a href="#location" class="nav-link" data-i18n="nav_location">पत्ता & नकाशे 📍</a></li>
+        </ul>
+      </nav>
+
+      <!-- Utility Controls (Theme, Language, Cart Button, Mobile Menu) -->
+      <div class="header-controls">
+        
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+          <button class="lang-btn active" data-lang="mr" title="मराठी">मराठी</button>
+          <button class="lang-btn" data-lang="hi" title="हिंदी">हिंदी</button>
+          <button class="lang-btn" data-lang="en" title="English">EN</button>
+        </div>
+
+        <!-- Theme Toggle (Light / Dark) -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle light or dark theme" title="थीम बदला">
+          <span class="theme-icon light-icon">☀️</span>
+          <span class="theme-icon dark-icon">🌙</span>
+        </button>
+
+        <!-- Cart Quick Trigger -->
+        <button class="cart-trigger-btn" id="cartTriggerBtn" aria-label="Open Order Cart">
+          <span class="cart-icon">🛍️</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+
+        <!-- Call CTA -->
+        <a href="tel:+919156700803" class="btn btn-sm btn-outline hide-on-mobile call-header-btn">
+          📞 <span>9156-700-803</span>
+        </a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle mobile menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="hero-bg-overlay"></div>
+      <div class="container hero-container">
+        
+        <div class="hero-content">
+          <div class="hero-branch-badge">
+            <span class="badge-accent">📍 <span data-i18n="branch_badge">शाखा नं. १८ • डी.वाय. पाटील चौक, लोहगाव, पुणे</span></span>
+            <span class="veg-badge"><span class="veg-dot"></span> 100% Pure Veg</span>
+          </div>
+
+          <h1 class="hero-headline">
+            <span class="slogan-lead" data-i18n="hero_slogan_lead">चहा म्हटलं कि</span>
+            <span class="slogan-main" data-i18n="hero_slogan_main">आम्हीच! ☕</span>
+          </h1>
+
+          <p class="hero-tagline" data-i18n="hero_description">
+            अहमदनगरची सुप्रसिद्ध अस्सल चहा आणि अस्सल चवीचा मक्खन बन मस्का आता लोहगाव, पुणे येथे! कॉलेज कट्टा, मित्रांच्या गप्पा आणि गरमागरम चहाचा घोट.
+          </p>
+
+          <!-- Wall Banner Quote Highlight -->
+          <div class="hero-quote-box">
+            <span class="quote-mark">“</span>
+            <span class="quote-text" data-i18n="hero_quote">जेवण नसेल तरी चालेल, चहा मात्र हवाच!</span>
+            <span class="quote-mark">”</span>
+          </div>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-cta-group">
+            <a href="#menu" class="btn btn-primary btn-lg pulse-btn">
+              <span data-i18n="cta_view_menu">📋 मेनू कार्ड पहा (View Menu)</span>
+            </a>
+            <a href="#location" class="btn btn-secondary btn-lg">
+              <span data-i18n="cta_directions">📍 गुगल मॅप दिशा (Get Directions)</span>
+            </a>
+            <a href="https://wa.me/919156700803?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%BE%E0%A4%B0!%20%E0%A4%AE%E0%A4%B2%E0%A4%BE%20%E0%A4%85%E0%A4%B8%E0%A5%8D%E0%A4%B8%E0%A4%B2%20%E0%A4%9a%E0%A4%B9%E0%A4%BE%E0%A4%AA%E0%A5%8D%E0%A4%B0%E0%A5%87%E0%A4%AE%E0%A5%80%20%E0%A4%B2%E0%A5%8B%E0%A4%B9%E0%A4%97%E0%A4%BE%E0%A4%B5%20%E0%A4%B6%E0%A4%BE%E0%A4%96%E0%A5%87%E0%A4%A4%20%E0%A4%91%E0%A4%B0%E0%A5%8D%E0%A4%A1%E0%A4%B0%20%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%AF%E0%A4%9a%E0%A5%80%20%E0%A4%86%E0%A4%B9%E0%A5%87." target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
+              <span>💬 WhatsApp ऑर्डर</span>
+            </a>
+          </div>
+
+          <!-- Feature Highlights Bar -->
+          <div class="hero-features-strip">
+            <div class="feat-item">
+              <span class="feat-icon">🫖</span>
+              <div>
+                <strong data-i18n="feat_1_title">अस्सल चहा चव</strong>
+                <small data-i18n="feat_1_sub">खास नगरचा सिक्रेट मसाला</small>
+              </div>
+            </div>
+            <div class="feat-item">
+              <span class="feat-icon">🧈</span>
+              <div>
+                <strong data-i18n="feat_2_title">असली मक्खन बन मस्का</strong>
+                <small data-i18n="feat_2_sub">मऊ लुसलुशीत ताज्या बनमध्ये</small>
+              </div>
+            </div>
+            <div class="feat-item">
+              <span class="feat-icon">🎓</span>
+              <div>
+                <strong data-i18n="feat_3_title">विद्यार्थी कट्टा</strong>
+                <small data-i18n="feat_3_sub">DY पाटील कॉलेज समोर</small>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Hero Visual Showcase Card -->
+        <div class="hero-visual-card">
+          <div class="hero-card-inner">
+            <div class="card-glow"></div>
+            <div class="board-mockup">
+              <div class="board-header">
+                <span class="board-subtitle">नगर चे सुप्रसिद्ध...</span>
+                <div class="board-main-title">अस्सल चहाप्रेमी</div>
+                <span class="board-badge">शाखा नं. १८</span>
+              </div>
+              <div class="board-body-preview">
+                <div class="hero-img-wrap">
+                  <img src="assets/hero_chai_bun_maska.jpg" alt="अस्सल चहा आणि मक्खन बन मस्का" class="hero-showcase-img" onerror="handleImgError(this)">
+                  <div class="img-badge-overlay">☕ Garma-Garam Cutting Chai</div>
+                </div>
+                <div class="bun-maska-badge">
+                  <span>🧈 असली मक्खन बन मस्का</span>
+                  <strong>₹40 पासून सुरू</strong>
+                </div>
+              </div>
+              <div class="board-footer-quote">
+                “चहा म्हटलं कि आम्हीच!”
+              </div>
+            </div>
+            
+            <div class="floating-chip chip-1">
+              <span class="chip-icon">⭐ 4.9/5</span>
+              <span data-i18n="rating_text">५०००+ समाधानी चहाप्रेमी</span>
+            </div>
+            <div class="floating-chip chip-2">
+              <span class="chip-icon">⚡</span>
+              <span data-i18n="service_text">Pay First • Self Service</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Tea Quotes & Marathi Vibe Ticker Section -->
+    <section class="quotes-ticker-section" id="quotes">
+      <div class="container-fluid px-0">
+        <div class="ticker-wrapper">
+          <div class="ticker-track">
+            <span class="ticker-item">☕ <strong>जेवण नसेल तरी चालेल, चहा मात्र हवाच!</strong></span>
+            <span class="ticker-item">❤️ <strong>Dear चहा, तुझ्याशिवाय माझं अजिबात करमत नाही!</strong></span>
+            <span class="ticker-item">🔥 <strong>चहा म्हटलं कि आम्हीच!</strong></span>
+            <span class="ticker-item">🧈 <strong>असली मक्खन बन मस्का + स्पेशल चहा = परफेक्ट सकाळ!</strong></span>
+            <span class="ticker-item">🎓 <strong>DY पाटील कॉलेजचा नंबर १ चहा कट्टा!</strong></span>
+            <span class="ticker-item">☕ <strong>इथे तिथे मागे पुढे... चहा चहा चहा!</strong></span>
+            <!-- Duplicate for continuous loop -->
+            <span class="ticker-item">☕ <strong>जेवण नसेल तरी चालेल, चहा मात्र हवाच!</strong></span>
+            <span class="ticker-item">❤️ <strong>Dear चहा, तुझ्याशिवाय माझं अजिबात करमत नाही!</strong></span>
+            <span class="ticker-item">🔥 <strong>चहा म्हटलं कि आम्हीच!</strong></span>
+            <span class="ticker-item">🧈 <strong>असली मक्खन बन मस्का + स्पेशल चहा = परफेक्ट सकाळ!</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specialities / Signature Items Section -->
+    <section class="specialities-section" id="specialities">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle" data-i18n="spec_sub">आमची खास वैशिष्ट्ये</span>
+          <h2 class="section-title" data-i18n="spec_title">अस्सल चहाप्रेमी स्पेशल पदार्थ</h2>
+          <p class="section-description" data-i18n="spec_desc">
+            प्रत्येक घोटात आणि घासात नगरची पारंपरिक अस्सल चव आणि ताजेपणा.
+          </p>
+        </div>
+
+        <div class="speciality-cards-grid">
+          
+          <!-- Card 1: Assal Chaha -->
+          <div class="spec-card">
+            <div class="spec-card-media">
+              <img src="assets/menu/chaha.jpg" alt="अस्सल चहा (Special Chai)" class="spec-img" loading="lazy" onerror="handleImgError(this)">
+              <span class="spec-tag" data-i18n="tag_bestseller">सर्वाधिक पसंती</span>
+            </div>
+            <div class="spec-card-body">
+              <div class="spec-head">
+                <h3 data-i18n="item_tea_name">अस्सल चहा (Special Chai)</h3>
+                <span class="price-chip">₹15 / ₹30</span>
+              </div>
+              <p data-i18n="item_tea_desc">
+                उत्कृष्ट चहा पावडर, वेलची, आले आणि पारंपरिक खमंग मसाल्यांचा संगम. घोट घेताच उत्साह!
+              </p>
+              <button class="btn btn-sm btn-outline-primary add-direct-btn" data-id="chaha-half">
+                + <span data-i18n="add_to_cart">ऑर्डरमध्ये जोडा (Half ₹15)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 2: Makkhan Bun Maska -->
+          <div class="spec-card">
+            <div class="spec-card-media">
+              <img src="assets/menu/bun_maska.jpg" alt="मक्खन बन मस्का (Bun Maska)" class="spec-img" loading="lazy" onerror="handleImgError(this)">
+              <span class="spec-tag badge-gold" data-i18n="tag_special">असली मक्खन</span>
+            </div>
+            <div class="spec-card-body">
+              <div class="spec-head">
+                <h3 data-i18n="item_bun_name">मक्खन बन मस्का (Bun Maska)</h3>
+                <span class="price-chip">₹40</span>
+              </div>
+              <p data-i18n="item_bun_desc">
+                मऊ आणि ताजा बन, त्यावर भरपूर असली अमूल लोणी/मक्खन. चहात बुडवून खाण्याचा अस्सल आनंद!
+              </p>
+              <button class="btn btn-sm btn-outline-primary add-direct-btn" data-id="bun-maska">
+                + <span data-i18n="add_to_cart">ऑर्डरमध्ये जोडा (₹40)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 3: Cold Coffee -->
+          <div class="spec-card">
+            <div class="spec-card-media">
+              <img src="assets/menu/cold_coffee.jpg" alt="स्पेशल कोल्ड कॉफी (Cold Coffee)" class="spec-img" loading="lazy" onerror="handleImgError(this)">
+              <span class="spec-tag" data-i18n="tag_youth_fav">युवकांची पसंती</span>
+            </div>
+            <div class="spec-card-body">
+              <div class="spec-head">
+                <h3 data-i18n="item_coldcoffee_name">स्पेशल कोल्ड कॉफी (Cold Coffee)</h3>
+                <span class="price-chip">₹50</span>
+              </div>
+              <p data-i18n="item_coldcoffee_desc">
+                घट्ट, क्रीमी आणि चॉकलेटी फ्लेवरने भरलेली थंडगार कोल्ड कॉफी. कॉलेज तरुणांची पहिली पसंती.
+              </p>
+              <button class="btn btn-sm btn-outline-primary add-direct-btn" data-id="cold-coffee">
+                + <span data-i18n="add_to_cart">ऑर्डरमध्ये जोडा (₹50)</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Card 4: Masala Doodh -->
+          <div class="spec-card">
+            <div class="spec-card-media">
+              <img src="assets/menu/masala_doodh.jpg" alt="मसाला दूध (Masala Doodh)" class="spec-img" loading="lazy" onerror="handleImgError(this)">
+              <span class="spec-tag badge-amber" data-i18n="tag_healthy">पौष्टिक & चवदार</span>
+            </div>
+            <div class="spec-card-body">
+              <div class="spec-head">
+                <h3 data-i18n="item_masaladoodh_name">मसाला दूध (Masala Doodh)</h3>
+                <span class="price-chip">₹20 / ₹40</span>
+              </div>
+              <p data-i18n="item_masaladoodh_desc">
+                केसर, काजू, बदाम आणि वेलचीयुक्त सुगंधी उकळते गरम दूध. आरोग्य आणि स्वादाचा मिलाफ.
+              </p>
+              <button class="btn btn-sm btn-outline-primary add-direct-btn" data-id="masala-doodh-half">
+                + <span data-i18n="add_to_cart">ऑर्डरमध्ये जोडा (Half ₹20)</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Digital Menu Section -->
+    <section class="menu-section" id="menu">
+      <div class="container">
+        
+        <!-- Menu Header -->
+        <div class="section-header text-center">
+          <span class="section-subtitle" data-i18n="menu_subtitle">नगर चे सुप्रसिद्ध दरपत्रक</span>
+          <h2 class="section-title" data-i18n="menu_title">डिजिटल मेनू कार्ड (Menu Card)</h2>
+          <p class="section-description" data-i18n="menu_desc">
+            आमच्या दुकानातील सर्व गरमागरम चहा, नाश्ता आणि अस्सल बन मस्काचे दर. थेट कार्टमध्ये जोडून WhatsApp वर ऑर्डर करा!
+          </p>
+        </div>
+
+        <!-- Menu Search & Filter Controls -->
+        <div class="menu-controls-wrapper">
+          
+          <!-- Search Bar -->
+          <div class="menu-search-box">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="menuSearchInput" placeholder="पदार्थ शोधा... (उदा. चहा, बन मस्का, पॅटीस)" data-i18n-placeholder="menu_search_placeholder" aria-label="Search menu">
+            <button class="search-clear-btn" id="searchClearBtn" style="display:none;">✕</button>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="category-tabs" id="categoryTabs">
+            <button class="cat-pill active" data-category="all">
+              <span>🍽️</span> <span data-i18n="cat_all">सर्व मेनू (All)</span>
+            </button>
+            <button class="cat-pill" data-category="chai">
+              <span>☕</span> <span data-i18n="cat_chai">चहा & हॉट ड्रिंक्स</span>
+            </button>
+            <button class="cat-pill" data-category="bun">
+              <span>🧈</span> <span data-i18n="cat_bun">असली मक्खन बन मस्का</span>
+            </button>
+            <button class="cat-pill" data-category="bread">
+              <span>🍞</span> <span data-i18n="cat_bread">ब्रेड & सँडविच</span>
+            </button>
+            <button class="cat-pill" data-category="snacks">
+              <span>🥐</span> <span data-i18n="cat_snacks">खमंग स्नॅक्स & पॅटीस</span>
+            </button>
+            <button class="cat-pill" data-category="cold">
+              <span>🥤</span> <span data-i18n="cat_cold">कोल्ड कॉफी</span>
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Live Menu Grid -->
+        <div class="menu-items-grid" id="menuGrid">
+          <!-- Dynamically Rendered by script.js from exact board menu data -->
+        </div>
+
+        <!-- No Results Fallback -->
+        <div class="no-results-box" id="noResultsBox" style="display:none;">
+          <div class="no-res-icon">☕</div>
+          <h3 data-i18n="no_item_found">हा पदार्थ सापडला नाही!</h3>
+          <p data-i18n="no_item_desc">कृपया इतर नाव शोधून पहा किंवा सर्व मेनू तपासा.</p>
+          <button class="btn btn-outline-primary" id="resetSearchBtn" data-i18n="show_all_menu">सर्व मेनू पहा</button>
+        </div>
+
+        <!-- Menu Notice / Banner -->
+        <div class="menu-bottom-notice">
+          <div class="notice-item">
+            <span class="veg-badge"><span class="veg-dot"></span> 100% शाकाहारी (Pure Veg)</span>
+          </div>
+          <div class="notice-item">
+            <span>⚡ <strong>Pay First • Self Service</strong></span>
+          </div>
+          <div class="notice-item">
+            <span>📦 पार्सल सुविधा उपलब्ध</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Why Choose Us / Shop Heritage & Vibe Section -->
+    <section class="heritage-section">
+      <div class="container">
+        <div class="heritage-grid">
+          
+          <div class="heritage-content">
+            <span class="section-subtitle" data-i18n="heritage_sub">आमची परंपरा आणि चव</span>
+            <h2 class="heritage-title" data-i18n="heritage_title">
+              नगरची चव, पुण्याची शान!<br>
+              <span class="text-amber">अस्सल चहाप्रेमी</span>
+            </h2>
+            
+            <p class="heritage-para" data-i18n="heritage_p1">
+              २०१८ पासून अहमदनगरच्या सुप्रसिद्ध चहा परंपरेला जपत, अस्सल चहाप्रेमी आज हजारो चहा रसिकांच्या मनावर अधिराज्य गाजवत आहे. 
+            </p>
+            <p class="heritage-para" data-i18n="heritage_p2">
+              शाखा नं. १८ – डी.वाय. पाटील कॉलेज चौक, लोहगाव येथे आम्ही घेऊन आलो आहोत अस्सल कडक चहा, ताज्या लोण्याने भरलेला मक्खन बन मस्का, क्रिमरोल आणि झणझणीत पॅटीस. कॉलेज कट्टा असो किंवा ऑफिसचा ब्रेक, आमचा चहा मनाला नवचैतन्य देतो!
+            </p>
+
+            <div class="heritage-stats">
+              <div class="stat-box">
+                <span class="stat-number">2018</span>
+                <span class="stat-label" data-i18n="stat_est">स्थापना वर्ष</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">18+</span>
+                <span class="stat-label" data-i18n="stat_branches">यशस्वी शाखा</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">1000+</span>
+                <span class="stat-label" data-i18n="stat_cups">रोजचे चहा कप</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-number">100%</span>
+                <span class="stat-label" data-i18n="stat_pure">अस्सल मक्खन</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Wall Poster Quotes & Visual Showcase Display -->
+          <div class="heritage-quotes-cards">
+            
+            <div class="heritage-photo-card">
+              <img src="assets/cold_coffee_snacks.jpg" alt="स्पेशल कोल्ड कॉफी, पॅटीस आणि अस्सल बन मस्का" class="heritage-showcase-img" onerror="handleImgError(this)">
+              <div class="photo-card-overlay">
+                <span>🥤 स्पेशल थिक कोल्ड कॉफी + खमंग पॅटीस</span>
+              </div>
+            </div>
+
+            <div class="wall-frame frame-1">
+              <div class="frame-pin"></div>
+              <div class="frame-tag">कट्टा कोट्स</div>
+              <p class="frame-quote">“जेवण नसेल तरी चालेल, चहा मात्र हवाच!”</p>
+              <div class="frame-author">- अस्सल चहाप्रेमी</div>
+            </div>
+
+            <div class="wall-frame frame-2">
+              <div class="frame-pin"></div>
+              <div class="frame-tag">प्रेम चहावर</div>
+              <p class="frame-quote">“Dear चहा, तुझ्याशिवाय माझं अजिबात करमत नाही ❤️”</p>
+              <div class="frame-author">- पुणेकर चहाप्रेमी</div>
+            </div>
+
+            <div class="wall-frame frame-3">
+              <div class="frame-pin"></div>
+              <div class="frame-tag">चहा मंत्र</div>
+              <p class="frame-quote">“इथे तिथे मागे पुढे... चहा चहा चहा ☕”</p>
+              <div class="frame-author">- डी.वाय. पाटील कट्टा</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Student & Customer Reviews Section -->
+    <section class="reviews-section">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-subtitle" data-i18n="reviews_sub">चहाप्रेमींचे अनुभव</span>
+          <h2 class="section-title" data-i18n="reviews_title">ग्राहकांचे मनोगत & रेटिंग्स ⭐ 4.9</h2>
+          <p class="section-description" data-i18n="reviews_desc">
+            डी.वाय. पाटील कॉलेजचे विद्यार्थी आणि लोहगावातील स्थानिकांचे अस्सल चहाप्रेमीबद्दल काय मत आहे?
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">रो</div>
+              <div class="reviewer-meta">
+                <h4>रोहित गायकवाड</h4>
+                <small>डी.वाय. पाटील कॉलेज विद्यार्थी (DY Patil Engg.)</small>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              "कॉलेजच्या लेक्चर्सनंतर अस्सल चहाप्रेमीचा ₹15 चा चहा आणि मक्खन बन मस्का खाल्ल्याशिवाय दिवस पूर्णच होत नाही. टेस्ट एकदम झक्कास आणि कडक आहे!"
+            </p>
+            <span class="review-item-tag">आवडता पदार्थ: स्पेशल चहा + बन मस्का</span>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">प्र</div>
+              <div class="reviewer-meta">
+                <h4>प्रतीक्षा कांबळे</h4>
+                <small>लोहगाव निवासी (Lohegaon Local)</small>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              "नगरची अस्सल चहाची चव खरोखर पुण्यात मिळाली. मसाला दूध आणि चॉकलेट बन मस्का तर लहान मुलांना खूप आवडतो. स्वच्छ जागा आणि फास्ट सर्व्हिस!"
+            </p>
+            <span class="review-item-tag">आवडता पदार्थ: मसाला दूध, चॉकलेट बन मस्का</span>
+          </div>
+
+          <div class="review-card">
+            <div class="review-header">
+              <div class="reviewer-avatar">अ</div>
+              <div class="reviewer-meta">
+                <h4>अमित शर्मा</h4>
+                <small>हॉस्टेल विद्यार्थी (DY Patil Hostel)</small>
+              </div>
+              <div class="review-stars">★★★★★</div>
+            </div>
+            <p class="review-text">
+              "₹50 वाली कोल्ड कॉफी आणि गरम आलू पॅटीस बेस्ट कॉम्बिनेशन आहे. रात्री ११:३० पर्यंत सुरू असतं त्यामुळे स्टडी ब्रेक्ससाठी परफेक्ट अड्डा आहे."
+            </p>
+            <span class="review-item-tag">आवडता पदार्थ: कोल्ड कॉफी + आलू पॅटीस</span>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Franchise Inquiry Section -->
+    <section class="franchise-section" id="franchise">
+      <div class="container">
+        <div class="franchise-card-wrap">
+          
+          <div class="franchise-info">
+            <span class="badge-accent">🤝 बिझनेस संधी (Business Opportunity)</span>
+            <h2 class="franchise-title" data-i18n="franchise_head">
+              अस्सल चहाप्रेमी फ्रँचायझी सुरू करा!
+            </h2>
+            <p class="franchise-desc" data-i18n="franchise_desc">
+              कमी गुंतवणुकीत भरघोस नफा आणि महाराष्ट्रातील वेगाने वाढणारा सुप्रसिद्ध चहा ब्रँड. आपल्या शहरात किंवा भागात आजच स्वतःची अस्सल चहाप्रेमी शाखा उघडा!
+            </p>
+
+            <ul class="franchise-perks">
+              <li>✔️ <strong>कमी भांडवल & उत्तम नफा</strong> (Low Investment, High Returns)</li>
+              <li>✔️ <strong>कच्चा माल & चहा मसाला सपोर्ट</strong> (Complete Raw Material & Recipe)</li>
+              <li>✔️ <strong>कर्मचारी प्रशिक्षण & मार्गदर्शन</strong> (Staff Training & Setup Support)</li>
+              <li>✔️ <strong>सोशल मीडिया & ब्रँडिंग मार्केटिंग</strong> (Brand Marketing)</li>
+            </ul>
+
+            <div class="franchise-contact-box">
+              <div class="f-call-icon">📞</div>
+              <div>
+                <small data-i18n="franchise_contact_label">थेट फ्रँचायझी चौकशी नंबर:</small>
+                <div class="f-phone-number">
+                  <a href="tel:+919156700803">+91 9156-700-803</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Franchise Form -->
+          <div class="franchise-form-box">
+            <h3 data-i18n="franchise_form_title">फ्रँचायझी फॉर्म भरा</h3>
+            <p data-i18n="franchise_form_sub">आमची टीम २४ तासांत आपल्याशी संपर्क करेल.</p>
+
+            <form id="franchiseForm">
+              <div class="form-group">
+                <label for="fName" data-i18n="label_name">आपले नाव (Full Name)</label>
+                <input type="text" id="fName" required placeholder="उदा. राहुल शिंदे">
+              </div>
+
+              <div class="form-group">
+                <label for="fPhone" data-i18n="label_phone">मोबाईल नंबर (Phone Number)</label>
+                <input type="tel" id="fPhone" required placeholder="उदा. 9876543210" pattern="[0-9]{10}">
+              </div>
+
+              <div class="form-group">
+                <label for="fCity" data-i18n="label_city">गाव / शहर (City / Location)</label>
+                <input type="text" id="fCity" required placeholder="उदा. पुणे / पिंपरी चिंचवड / नगर">
+              </div>
+
+              <div class="form-group">
+                <label for="fInvestment" data-i18n="label_budget">अपेक्षित गुंतवणूक (Budget)</label>
+                <select id="fInvestment">
+                  <option value="2-3 Lakhs">₹२ ते ₹३ लाख</option>
+                  <option value="3-5 Lakhs">₹३ ते ₹५ लाख</option>
+                  <option value="5+ Lakhs">₹५ लाखांपेक्षा जास्त</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                🚀 <span data-i18n="btn_submit_franchise">फ्रँचायझी माहिती पाठवा (WhatsApp)</span>
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Google Maps Section -->
+    <section class="location-section" id="location">
+      <div class="container">
+        
+        <div class="section-header text-center">
+          <span class="section-subtitle" data-i18n="loc_sub">आम्हाला भेट द्या</span>
+          <h2 class="section-title" data-i18n="loc_title">पत्ता आणि गुगल मॅप लोकेशन (Store Location)</h2>
+          <p class="section-description" data-i18n="loc_desc">
+            डी.वाय. पाटील कॉलेज चौक, लोहगाव, पुणे. सहज पोहोचण्यासाठी खालील गुगल मॅप आणि दिशा बटण वापरा.
+          </p>
+        </div>
+
+        <div class="location-layout">
+          
+          <!-- Info Details Card -->
+          <div class="location-card">
+            
+            <div class="loc-head-badge">
+              <span class="badge-pill">शाखा नं. १८ (Branch 18)</span>
+              <span class="status-open">🟢 आता सुरू आहे (Open Now)</span>
+            </div>
+
+            <h3 class="loc-shop-name">अस्सल चहाप्रेमी (Assal Chahapremi)</h3>
+            
+            <div class="loc-detail-row">
+              <span class="loc-icon">📍</span>
+              <div>
+                <strong>पत्ता (Address):</strong>
+                <p data-i18n="full_address">
+                  डी.वाय. पाटील कॉलेज चौक (D.Y. Patil College Chowk), लोहगाव (Lohegaon), पुणे (Pune), महाराष्ट्र - ४११०४७
+                </p>
+                <small class="landmark-note">🏛️ Landmark: Opposite D.Y. Patil Knowledge City / College Main Gate, Lohegaon Chowk</small>
+              </div>
+            </div>
+
+            <div class="loc-detail-row">
+              <span class="loc-icon">⏰</span>
+              <div>
+                <strong>वेळ (Shop Timings):</strong>
+                <p data-i18n="timings_val">सकाळी ०६:०० ते रात्री ११:३० (दररोज सुरू)</p>
+              </div>
+            </div>
+
+            <div class="loc-detail-row">
+              <span class="loc-icon">📞</span>
+              <div>
+                <strong>संपर्क क्रमांक (Contact):</strong>
+                <p><a href="tel:+919156700803" class="phone-link">+91 9156-700-803</a></p>
+              </div>
+            </div>
+
+            <div class="loc-actions">
+              <a href="https://www.google.com/maps/search/?api=1&query=DY+Patil+College+Lohegaon+Pune" target="_blank" rel="noopener" class="btn btn-primary">
+                🗺️ <span data-i18n="btn_maps_direct">Google Maps वर दिशा मिळवा</span>
+              </a>
+              <a href="tel:+919156700803" class="btn btn-secondary">
+                📞 <span data-i18n="btn_call_store">थेट कॉल करा</span>
+              </a>
+              <button class="btn btn-outline" id="shareLocationBtn">
+                🔗 <span data-i18n="btn_share">लोकेशन शेअर करा</span>
+              </button>
+            </div>
+
+          </div>
+
+          <!-- Embedded Google Map Responsive Container -->
+          <div class="map-embed-wrapper">
+            <iframe 
+              title="Assal Chahapremi DY Patil Chowk Lohegaon Pune Google Map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15127.876008436577!2d73.90564639999999!3d18.6081498!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c7a52e008d7d%3A0x6b4594c34a9b6c1!2sDr%20D%20Y%20Patil%20Knowledge%20City%20Charholi%20Bk%20Lohegaon%20Pune!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+            
+            <div class="map-overlay-badge">
+              <span>☕ अस्सल चहाप्रेमी @ DY पाटील चौक</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Sticky Bottom Cart Bar (Appears when items are selected) -->
+  <div class="sticky-cart-bar" id="stickyCartBar">
+    <div class="container sticky-cart-inner">
+      <div class="cart-summary-text">
+        <div class="cart-count-title">
+          <span id="cartItemCount">0</span> <span data-i18n="cart_items_selected">पदार्थ निवडले</span>
+        </div>
+        <div class="cart-total-price">
+          <span data-i18n="cart_total_label">एकूण:</span> <strong>₹<span id="cartTotalPrice">0</span></strong>
+        </div>
+      </div>
+      
+      <div class="cart-bar-actions">
+        <button class="btn btn-sm btn-outline-light" id="cartClearBtn" data-i18n="cart_clear">रिकामे करा</button>
+        <button class="btn btn-whatsapp pulse-btn" id="cartWhatsAppOrderBtn">
+          <span>💬 WhatsApp ऑर्डर पाठवा</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Modal / Side Drawer -->
+  <div class="cart-drawer-overlay" id="cartDrawerOverlay">
+    <div class="cart-drawer" id="cartDrawer">
+      
+      <div class="cart-drawer-header">
+        <div class="drawer-title-wrap">
+          <span class="drawer-icon">🛍️</span>
+          <h3 data-i18n="cart_drawer_title">आपली चहा & नाश्ता ऑर्डर</h3>
+        </div>
+        <button class="drawer-close-btn" id="cartDrawerCloseBtn">✕</button>
+      </div>
+
+      <div class="cart-drawer-body" id="cartDrawerBody">
+        <div class="cart-empty-state" id="cartEmptyState">
+          <div class="empty-cup">🫖</div>
+          <h4 data-i18n="cart_empty_title">ऑर्डर कार्ट रिकामी आहे!</h4>
+          <p data-i18n="cart_empty_desc">मेनू कार्डमधून तुमचे आवडते चहा, बन मस्का आणि स्नॅक्स निवडा.</p>
+          <a href="#menu" class="btn btn-primary btn-sm" id="closeAndGoMenuBtn" data-i18n="cart_go_menu">मेनू कार्ड पहा</a>
+        </div>
+
+        <!-- Populated dynamically -->
+        <div class="cart-items-list" id="cartItemsList"></div>
+      </div>
+
+      <div class="cart-drawer-footer" id="cartDrawerFooter" style="display:none;">
+        <div class="cart-bill-breakdown">
+          <div class="bill-row">
+            <span data-i18n="bill_subtotal">उपएकूण (Subtotal):</span>
+            <span>₹<span id="billSubtotal">0</span></span>
+          </div>
+          <div class="bill-row bill-total">
+            <span data-i18n="bill_total">एकूण बिल (Total):</span>
+            <span class="highlight-price">₹<span id="billTotal">0</span></span>
+          </div>
+        </div>
+
+        <div class="order-notes-input">
+          <input type="text" id="orderSpecialNote" placeholder="विशेष सूचना (उदा. पार्सल हवंय, कमी साखर...)" data-i18n-placeholder="order_note_placeholder">
+        </div>
+
+        <button class="btn btn-whatsapp btn-block btn-lg" id="drawerWhatsAppBtn">
+          <span>💬 WhatsApp वर ऑर्डर द्या (Send to WhatsApp)</span>
+        </button>
+        
+        <small class="self-service-rem" data-i18n="self_service_note">⚡ Pay First & Self Service at Store Counter</small>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="photo-modal-overlay" id="photoModalOverlay">
+    <div class="photo-modal-card">
+      <button class="photo-modal-close" id="photoModalCloseBtn">✕</button>
+      <div class="photo-modal-img-wrap">
+        <img src="" alt="Menu Item Preview" id="photoModalImg">
+      </div>
+      <div class="photo-modal-caption">
+        <h3 id="photoModalTitle">Item Name</h3>
+        <span class="veg-badge"><span class="veg-dot"></span> 100% Pure Veg</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      
+      <div class="footer-col footer-brand-col">
+        <div class="footer-logo">
+          <span class="f-logo-icon">☕</span>
+          <div class="f-logo-text">
+            <span class="f-sub">नगर चे सुप्रसिद्ध</span>
+            <h3>अस्सल चहाप्रेमी</h3>
+            <span class="f-tag">शाखा नं. १८ • डी.वाय. पाटील चौक, लोहगाव</span>
+          </div>
+        </div>
+        <p class="footer-about" data-i18n="footer_about">
+          अस्सल चहाप्रेमी - जिथे चहाची प्रत्येक घोट आठवण बनते! अस्सल चव, अस्सल मक्खन आणि अस्सल मैत्रीचा कट्टा.
+        </p>
+        <div class="footer-social-links">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram" class="social-icon">📸</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook" class="social-icon">📘</a>
+          <a href="https://wa.me/919156700803" target="_blank" rel="noopener" aria-label="WhatsApp" class="social-icon">💬</a>
+          <a href="tel:+919156700803" aria-label="Phone" class="social-icon">📞</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title" data-i18n="footer_quick_links">द्रुत दुवे (Quick Links)</h4>
+        <ul class="footer-links">
+          <li><a href="#home" data-i18n="nav_home">मुखपृष्ठ</a></li>
+          <li><a href="#menu" data-i18n="nav_menu">मेनू कार्ड</a></li>
+          <li><a href="#specialities" data-i18n="nav_specialities">खासियती</a></li>
+          <li><a href="#franchise" data-i18n="nav_franchise">फ्रँचायझी चौकशी</a></li>
+          <li><a href="#location" data-i18n="nav_location">पत्ता & गुगल मॅप</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title" data-i18n="footer_menu_highlights">लोकप्रिय मेनू (Popular)</h4>
+        <ul class="footer-links">
+          <li><a href="#menu">अस्सल चहा (₹15/₹30)</a></li>
+          <li><a href="#menu">मक्खन बन मस्का (₹40)</a></li>
+          <li><a href="#menu">मक्खन चॉकलेट बन मस्का (₹60)</a></li>
+          <li><a href="#menu">स्पेशल कोल्ड कॉफी (₹50)</a></li>
+          <li><a href="#menu">मसाला दूध & पॅटीस</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-col-title" data-i18n="footer_contact_title">संपर्क & शाखा (Contact)</h4>
+        <p class="footer-contact-item">
+          📍 <span>डी.वाय. पाटील कॉलेज चौक, लोहगाव, पुणे - ४११०४७</span>
+        </p>
+        <p class="footer-contact-item">
+          📞 <span><a href="tel:+919156700803">+91 9156-700-803</a></span>
+        </p>
+        <p class="footer-contact-item">
+          ⏰ <span>सकाळी ६:०० ते रात्री ११:३० (दररोज)</span>
+        </p>
+        <div class="veg-badge-footer">
+          <span class="veg-dot"></span> 100% Pure Vegetarian
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>© 2018 - 2026 अस्सल चहाप्रेमी (Assal Chahapremi). सर्व हक्क राखीव (All Rights Reserved).</p>
+        <p class="designer-credit">Designed with ❤️ for Assal Chaha Lovers | DY Patil Lohegaon Pune</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
